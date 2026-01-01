@@ -1,0 +1,9 @@
+com\example\zomatoenrichment\controller\ReviewController.class
+com\example\zomatoenrichment\Repository\ReviewRepository$1.class
+com\example\zomatoenrichment\service\impl\EnrichmentServiceImpl.class
+com\example\zomatoenrichment\model\dto\EnrichedReviewDto.class
+com\example\zomatoenrichment\model\entity\Review.class
+com\example\zomatoenrichment\Repository\ReviewRepository.class
+com\example\zomatoenrichment\exception\GlobalExceptionHandler.class
+com\example\zomatoenrichment\service\EnrichmentService.class
+com\example\zomatoenrichment\ZomatoReviewEnrichmentApplication.class

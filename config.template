@@ -1,0 +1,71 @@
+# Configuration Template for Zomato Review ETL POC
+
+# Python ETL Configuration
+[ETL]
+# Google Play Store App ID for Zomato
+app_id = com.application.zomato
+
+# Number of reviews to extract (max 200 for free tier)
+review_count = 200
+
+# Language for reviews
+language = en
+
+# Country for reviews
+country = in
+
+# Review sorting (most_relevant, newest, rating)
+sort = most_relevant
+
+# Output file path
+output_file = data/processed/zomato_playstore_reviews.json
+
+# Java Service Configuration
+[SPRING]
+# Server port
+server.port = 8080
+
+# Application name
+spring.application.name = zomato-review-enrichment
+
+# Logging level
+logging.level.com.example = INFO
+
+# Data Source Configuration (for future database integration)
+[DATABASE]
+# JDBC URL (when using database instead of JSON file)
+# jdbc.url = jdbc:postgresql://localhost:5432/zomato_reviews
+
+# Database credentials
+# db.username = zomato_user
+# db.password = secure_password
+
+# API Configuration
+[API]
+# Base path for APIs
+api.base.path = /api/reviews
+
+# Enable CORS for web clients
+cors.enabled = true
+
+# Rate limiting (requests per minute)
+rate.limit = 100
+
+# Security Configuration (for production)
+[SECURITY]
+# JWT secret key (generate a secure random key)
+# jwt.secret = your-256-bit-secret-here
+
+# Token expiration time (in hours)
+# jwt.expiration = 24
+
+# Monitoring Configuration
+[MONITORING]
+# Enable health checks
+management.health.enabled = true
+
+# Enable metrics
+management.metrics.enabled = true
+
+# Enable actuator endpoints
+management.endpoints.web.exposure.include = health,info,metrics
